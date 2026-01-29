@@ -1,0 +1,40 @@
+.App{
+    width: 100vw;
+    height: 100vh;
+   
+}
+
+.config{
+    position: fixed;
+    right: 24px;
+    width: 320px;
+    bottom: 25vh;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.config_section_title{
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.config_section_values{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.item_label{
+    font-size: small;
+    color: #acacac;
+    transition: .4s all;
+}
+
+.item{
+    transition: .4s opacity;
+}
+.item.item--active .item_label{
+    color: white;
+}

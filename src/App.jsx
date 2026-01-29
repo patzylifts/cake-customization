@@ -1,20 +1,22 @@
-import { OrbitControls } from "@react-three/drei";
 import { Canvas } from "@react-three/fiber"
+import './App.css'
+import './components/Experience'
+import Experience from './components/Experience';
+import Configurator from "./components/Configurator";
+import { CustomizationProvider } from "./contexts/Customization";
 
 function App() {
   return (
     <>
-      <Canvas camera={{
-        position:[3, 3, 3],
-      }}>
-        <color attach="background"args= {["#333333"]}/>
-        <OrbitControls />
-        <mesh>
-          <boxGeometry args={[0.5, 0.5, 0.5]}/>
-          <meshNormalMaterial/>
-        </mesh>
-      </Canvas>
-  
+      <CustomizationProvider>
+        <div className='App'>
+        <Canvas>
+          <color attach="background" args={["#213547"]}/>
+          <Experience/>
+        </Canvas>
+        <Configurator/>
+        </div>
+      </CustomizationProvider>
     </>
   );
 }
